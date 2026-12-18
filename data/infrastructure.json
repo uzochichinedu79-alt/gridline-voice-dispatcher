@@ -1,0 +1,122 @@
+
+{
+  "operator": {
+    "operator_id": "GRIDLINE-ENERGY-001",
+    "name": "Gridline Energy Services",
+    "country": "Nigeria"
+  },
+  "sites": [
+    {
+      "site_id": "SITE-001",
+      "name": "Kubwa Community Health Centre",
+      "location": "Kubwa, Abuja",
+      "site_type": "healthcare",
+      "critical_site": true,
+      "people_served": 180,
+      "equipment_ids": [
+        "INV-001",
+        "BAT-001",
+        "SOL-001"
+      ]
+    },
+    {
+      "site_id": "SITE-002",
+      "name": "Gwarinpa Residential Mini-grid",
+      "location": "Gwarinpa, Abuja",
+      "site_type": "residential",
+      "critical_site": false,
+      "people_served": 320,
+      "equipment_ids": [
+        "INV-002",
+        "BAT-002"
+      ]
+    },
+    {
+      "site_id": "SITE-003",
+      "name": "Lugbe Water Treatment Station",
+      "location": "Lugbe, Abuja",
+      "site_type": "water_infrastructure",
+      "critical_site": true,
+      "people_served": 900,
+      "equipment_ids": [
+        "INV-003",
+        "BAT-003",
+        "GEN-003"
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "equipment_id": "INV-001",
+      "site_id": "SITE-001",
+      "equipment_type": "inverter",
+      "status": "fault",
+      "power_output_kw": 0,
+      "temperature_celsius": 76,
+      "fault_code": "INV-OVERLOAD"
+    },
+    {
+      "equipment_id": "BAT-001",
+      "site_id": "SITE-001",
+      "equipment_type": "battery",
+      "status": "degraded",
+      "battery_charge_percent": 8,
+      "temperature_celsius": 32,
+      "fault_code": null
+    },
+    {
+      "equipment_id": "SOL-001",
+      "site_id": "SITE-001",
+      "equipment_type": "solar_panel",
+      "status": "operational",
+      "power_output_kw": 0.2,
+      "temperature_celsius": 35,
+      "fault_code": null
+    },
+    {
+      "equipment_id": "INV-002",
+      "site_id": "SITE-002",
+      "equipment_type": "inverter",
+      "status": "operational",
+      "power_output_kw": 45,
+      "temperature_celsius": 41,
+      "fault_code": null
+    },
+    {
+      "equipment_id": "BAT-002",
+      "site_id": "SITE-002",
+      "equipment_type": "battery",
+      "status": "operational",
+      "battery_charge_percent": 82,
+      "temperature_celsius": 30,
+      "fault_code": null
+    },
+    {
+      "equipment_id": "INV-003",
+      "site_id": "SITE-003",
+      "equipment_type": "inverter",
+      "status": "degraded",
+      "power_output_kw": 12,
+      "temperature_celsius": 55,
+      "fault_code": "INV-OUTPUT-LOW"
+    },
+    {
+      "equipment_id": "BAT-003",
+      "site_id": "SITE-003",
+      "equipment_type": "battery",
+      "status": "operational",
+      "battery_charge_percent": 68,
+      "temperature_celsius": 31,
+      "fault_code": null
+    },
+    {
+      "equipment_id": "GEN-003",
+      "site_id": "SITE-003",
+      "equipment_type": "generator",
+      "status": "operational",
+      "power_output_kw": 20,
+      "temperature_celsius": 60,
+      "fault_code": null
+    }
+  ]
+}
